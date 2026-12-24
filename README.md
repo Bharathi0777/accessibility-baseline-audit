@@ -30,3 +30,9 @@ accessibility-baseline-audit/
 - server: Backend code
 - docs: Audit notes and screenshots
 - test: Testing files
+## Repository Structure
+
+- `client/` - Frontend code
+- `server/` - Backend code
+- `docs/` - Audit notes and screenshots
+- `accessibility-audit-filled.csv` - Filled accessibility audit sheet

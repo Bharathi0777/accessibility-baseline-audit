@@ -1,0 +1,6 @@
+issue_id,page_or_component,wcag_reference,evidence,severity,user_impact,recommended_fix,owner,status
+WEB-001,Header menu,2.4.7 Focus Visible,Focus disappears after Tenders,High,Keyboard user gets lost,Add clear focus outline,Frontend,Open
+WEB-002,Home page,2.4.1 Bypass Blocks,No skip to content link,Medium,Keyboard user tabs many times,Add skip link at top,Frontend,Open
+WEB-003,Top bar,1.4.3 Contrast,Lighthouse Accessibility score 73,High,Low vision users cannot read,Increase text contrast,Frontend,Open
+WEB-004,Banner image,1.1.1 Non-text Content,Image has no alt text,High,Screen reader cannot explain image,Add proper alt text,Frontend,Open
+WEB-005,Top icons,2.5.8 Target Size,Icons are very small,Medium,Old users cannot tap easily,Make icons bigger,Frontend,Open

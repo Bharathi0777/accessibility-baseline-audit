@@ -19,3 +19,58 @@
   </footer>
 </body>
 </html>
+<title>Accessibility Baseline Audit</title>
+<link rel="stylesheet" href="style.css">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessibility Baseline Audit</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    color: #1a1a1a;
+    background-color: #ffffff;
+  }
+  header, main, footer {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+  }
+  .skip-link:focus {
+    position: static;
+    display: inline-block;
+    padding: 10px;
+    background: #005fcc;
+    color: #ffffff;
+  }
+  a:focus-visible, button:focus-visible {
+    outline: 3px solid #005fcc;
+    outline-offset: 3px;
+  }
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <h1>Accessibility Baseline Audit</h1>
+  </header>
+
+  <main id="main">
+    <p>Welcome to our accessibility audit project.</p>
+    <button type="button">Start Audit</button>
+  </main>
+
+  <footer>
+    <p>Built with accessibility in mind.</p>
+  </footer>
+</body>
+</html>
